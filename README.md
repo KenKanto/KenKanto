@@ -1,16 +1,38 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**KenKanto/KenKanto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hello, I'm Kanto (@KenKanto) 👋
 
-Here are some ideas to get you started:
+*Hi, I'm just a boy learning how to talk to a computer — Lifelong learner* 🧑‍💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+I'm an Informatics student who's still exploring and hasn't decided which field to focus on. I love tinkering with tools, the terminal, and editors (Neovim 🐧).
+
+If you want to chat about coding or learn together, feel free to reach out 🤝
+
+- 🦀 Just started learning **Rust** seriously
+- 🧭 Still exploring, haven't picked a stack/field yet
+- ⌨️ Daily setup: **Visual Studio Code** on Windows
+- 📫 How to reach me: [kantocode.xx@gmail.com](mailto:kantocode.xx@gmail.com)
+- 🌐 Portfolio: [kenkanto.github.io/my-portofolio](https://kenkanto.github.io/my-portofolio/)
+- 📸 Instagram: [shabri.ai](https://instagram.com/shabri.ai)
+
+### Languages and Tools:
+
+<p>
+  <img src="https://skillicons.dev/icons?i=rust,js,nodejs,mysql,html,css,git,github,windows" alt="skills" />
+</p>
+
+### ⏱️ Coding Activity (WakaTime)
+
+[![WakaTime Profile](https://img.shields.io/badge/WakaTime-View%20My%20Stats-black?style=for-the-badge&logo=wakatime&logoColor=white)](https://wakatime.com/@KenKanto)
+
+<!-- Optional: total coding hours badge. Replace USER_ID with the ID from wakatime.com/share/embed -->
+<!-- [![wakatime](https://wakatime.com/badge/user/USER_ID.svg)](https://wakatime.com/@KenKanto) -->
+
+### 📊 GitHub Stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KenKanto&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KenKanto&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+</p>
