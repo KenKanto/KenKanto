@@ -14,7 +14,7 @@ If you want to chat about coding or learn together, feel free to reach out 🤝
 - 🧭 Still exploring, haven't picked a stack/field yet
 - ⌨️ Daily setup: **Visual Studio Code** on Windows
 - 📫 How to reach me: [kantocode.xx@gmail.com](mailto:kantocode.xx@gmail.com)
-- 🌐 Portfolio: [kenkanto.github.io/my-portofolio](https://kenkanto.github.io/my-portfolio/)
+- 🌐 Portfolio: [kenkanto.github.io/my-portfolio](https://kenkanto.github.io/my-portfolio/)
 - 📸 Instagram: [shabri.ai](https://instagram.com/shabri.ai)
 
 ### Languages and Tools:
