@@ -25,10 +25,10 @@ If you want to chat about coding or learn together, feel free to reach out 🤝
 
 ### ⏱️ Coding Activity (WakaTime)
 
-[![WakaTime Profile](https://wakatime.com/@3ccaafc0-2a9c-45d0-814d-2794e0661561)
+[![WakaTime Profile](https://img.shields.io/badge/WakaTime-View%20My%20Stats-black?style=for-the-badge&logo=wakatime&logoColor=white)](https://wakatime.com/@3ccaafc0-2a9c-45d0-814d-2794e0661561)
 
-<!-- Optional: total coding hours badge. Replace USER_ID with the ID from wakatime.com/share/embed -->
-<!-- [![wakatime](https://wakatime.com/badge/user/USER_ID.svg)](https://wakatime.com/@KenKanto) -->
+Optional: total coding hours badge. Replace USER_ID with the ID from wakatime.com/share/embed
+[![wakatime](https://wakatime.com/badge/user/USER_ID.svg)](https://wakatime.com/@3ccaafc0-2a9c-45d0-814d-2794e0661561) 
 
 ### 📊 GitHub Stats
 
