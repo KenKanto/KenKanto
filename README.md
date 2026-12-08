@@ -8,7 +8,7 @@
 
 I'm an Informatics student who's still exploring and hasn't decided which field to focus on. I love tinkering with tools, the terminal, and editors (VS Code).
 
-If you want to chat about coding or learn together, feel free to reach out 🤝
+I'm still a beginner, so any guidance, tips, or advice is always welcome 🙏
 
 - 🦀 Just started learning **Rust** seriously
 - 🧭 Still exploring, haven't picked a stack/field yet
