@@ -20,7 +20,7 @@ If you want to chat about coding or learn together, feel free to reach out 🤝
 ### Languages and Tools:
 
 <p>
-  <img src="https://skillicons.dev/icons?i=rust,js,nodejs,html,css,github,windows" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=rust,js,nodejs,html,css,github,windows" height="32" alt="skills" />
 </p>
 
 ### ⏱️ Coding Activity (WakaTime)
