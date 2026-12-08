@@ -6,7 +6,7 @@
 
 </div>
 
-I'm an Informatics student who's still exploring and hasn't decided which field to focus on. I love tinkering with tools, the terminal, and editors (Neovim 🐧).
+I'm an Informatics student who's still exploring and hasn't decided which field to focus on. I love tinkering with tools, the terminal, and editors (VS Code).
 
 If you want to chat about coding or learn together, feel free to reach out 🤝
 
@@ -33,6 +33,7 @@ If you want to chat about coding or learn together, feel free to reach out 🤝
 ### 📊 GitHub Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KenKanto&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KenKanto&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+  <a href="https://github.com/KenKanto?tab=followers"><img src="https://img.shields.io/github/followers/KenKanto?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Followers" /></a>
+  <a href="https://github.com/KenKanto/my-portofolio"><img src="https://img.shields.io/github/stars/KenKanto/my-portofolio?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Portfolio stars" /></a>
+  <a href="https://github.com/KenKanto?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View-black?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
