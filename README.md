@@ -10,7 +10,7 @@ I'm an Informatics student who's still exploring and hasn't decided which field 
 
 I'm still a beginner, so any guidance, tips, or advice is always welcome 🙏
 
-- 🦀 Just started learning **Rust** seriously
+- 🦀 Just started learning **Rust**
 - 🧭 Still exploring, haven't picked a stack/field yet
 - ⌨️ Daily setup: **Visual Studio Code** on Windows
 - 📫 How to reach me: [kantocode.xx@gmail.com](mailto:kantocode.xx@gmail.com)
