@@ -12,7 +12,6 @@ I'm still a beginner, so any guidance, tips, or advice is always welcome 🙏
 
 - 🦀 Just started learning **Rust**
 - 🧭 Still exploring, haven't picked a stack/field yet
-- ⌨️ Daily setup: **Visual Studio Code** on Windows
 - 📫 How to reach me: [kantocode.xx@gmail.com](mailto:kantocode.xx@gmail.com)
 - 🌐 Portfolio: [kenkanto.github.io/my-portfolio](https://kenkanto.github.io/my-portfolio/)
 - 📸 Instagram: [shabri.ai](https://instagram.com/shabri.ai)
@@ -20,7 +19,7 @@ I'm still a beginner, so any guidance, tips, or advice is always welcome 🙏
 ### Languages and Tools:
 
 <p>
-  <img src="https://skillicons.dev/icons?i=rust,js,nodejs,html,css,github,windows" height="32" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=rust,js,nodejs,html,css,vsode" height="24" alt="skills" />
 </p>
 
 ### ⏱️ Coding Activity (WakaTime)
