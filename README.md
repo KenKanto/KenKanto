@@ -4,6 +4,8 @@
 
 </div>
 
+*I'm just a boy learning how to talk to a computer — Lifelong learner* 🧑‍💻
+
 I'm an Informatics student who's still exploring and hasn't decided which field to focus on. I love tinkering with tools, the terminal, and editors (VS Code).
 
 I'm still a beginner, so any guidance, tips, or advice is always welcome 🙏
