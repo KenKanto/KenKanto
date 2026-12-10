@@ -16,7 +16,7 @@ I'm still a beginner, so any guidance, tips, or advice is always welcome 🙏
 ### Languages and Tools:
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,powershell,rust,js,nodejs,html,css," height="16" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=vscode,github,rust,js,nodejs,html,css," height="26" alt="skills" />
 </p>
 
 ### ⏱️ Coding Activity (WakaTime)
