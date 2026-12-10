@@ -2,9 +2,10 @@
 
 # Hello, I'm Kanto (@KenKanto) 👋
 
+*I'm just a boy learning how to talk to a computer — Lifelong learner* 🧑‍💻
 </div>
 
-*I'm just a boy learning how to talk to a computer — Lifelong learner* 🧑‍💻
+
 
 I'm an Informatics student who's still exploring and hasn't decided which field to focus on. I love tinkering with tools, the terminal, and editors (VS Code).
 
