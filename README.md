@@ -14,7 +14,7 @@ I'm still a beginner, so any guidance, tips, or advice is always welcome 🙏
 - 🦀 Just started learning **Rust**
 - 🧭 Still exploring, haven't picked a stack/field yet
 - 📫 How to reach me: [kantocode.xx@gmail.com](mailto:kantocode.xx@gmail.com)
-- 🌐 Portfolio: [kenkanto.github.io/my-portfolio](https://kenkanto.github.io/my-portfolio/)
+- 🌐 My frist web: [kenkanto.github.io/my-portfolio](https://kenkanto.github.io/my-portfolio/)
 
 ### Languages and Tools:
 
